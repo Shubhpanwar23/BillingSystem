@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+
+# Build folders
+x64/
+Debug/
+Release/
+build/
+
+# Qt generated files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# User-specific files
+*.vcxproj.user
+
+# Compiled binaries
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+
+# Logs
+logs/
+
+# Temporary files
+*.tmp
